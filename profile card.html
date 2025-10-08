@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <style>
+        body{
+            background-color: white;
+            min-height:100vh;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            margin:0;
+        }
+        .card{
+            width:650px;
+            margin:auto;
+            padding:32px;
+            background-color: white;
+            border-radius: 16px;
+            display:flex;
+            align-items:center;
+            justify-content: space-between;
+            flex-direction: row;
+            border:10px solid black;
+        }
+        .left{
+            display:flex;
+            align-items: center;
+            flex-direction:column;
+        }
+        .right{
+            display:flex;
+            align-items: center;
+            flex-direction:column;
+            
+        }
+        .left img{
+            height:150px;
+            width:150px;
+            object-fit:cover;
+            border-radius: 50%;
+
+        }
+        .heading{
+            text-align: center;
+            margin-top: 10px;
+        }
+        .button{
+            background-color: cyan;
+            border-radius: 8px;
+            padding: 1px;
+            margin:auto;
+            
+
+        }
+        
+        .botton:hover{
+            background-color:black;
+            color:white;
+
+        }
+        @media(max-width:640px){
+            .card{
+                display:flex;
+                flex-direction:column;
+                width:70vw;
+
+            }
+            .right{
+                align-items: center;
+            }
+            .button{
+                display:block;
+                flex-direction:column;
+                width: 90%;
+                margin:auto;
+
+            }
+        }
+
+    </style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgNCaIUxTY8PY8KvxPMR20NsbzwSLCvmIpCg&s" alt="Max Verstappen">
+      <h2>Max Verstappen</h2>
+    </div>
+
+    <div class="right">
+      <p>I am a professional Formula 1 driver on my way to win my 5th World Drivers Championship.
+        I am the best there is and no one can beat me.
+      </p>
+      <div class="buttons">
+        <button class="button">Contact</button>
+        <button class="button">Portfolio</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
